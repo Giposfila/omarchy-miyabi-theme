@@ -2,6 +2,10 @@
 
 A dark Omarchy theme inspired by Hoshimi Miyabi from Zenless Zone Zero, with midnight steel surfaces, ice-blue accents and crimson highlights.
 
+![Miyabi desktop preview](miyabi.webp)
+
+The preview shows the theme in a desktop session with Neovim and btop.
+
 ## Install
 
 ```bash
