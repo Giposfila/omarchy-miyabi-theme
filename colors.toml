@@ -1,0 +1,40 @@
+# Miyabi — midnight steel, icy cyan and crimson.
+# Omarchy generates application themes from this palette.
+mode = "dark"
+
+accent = "#70cfe0"
+selection = "#254758"
+selection_background = "#254758"
+selection_foreground = "#f1f8fa"
+muted = "#526571"
+
+background = "#0b1118"
+dark_background = "#080d13"
+darker_background = "#05090e"
+lighter_background = "#172630"
+
+foreground = "#d8e5e9"
+dark_foreground = "#8b9fa9"
+light_foreground = "#becfd5"
+bright_foreground = "#f3f8f9"
+
+# Blue stays readable in terminal output; cyan echoes the wallpaper highlights.
+red = "#e37680"
+yellow = "#dfc384"
+orange = "#e6a47b"
+green = "#94cbb4"
+cyan = "#70cfe0"
+blue = "#70cfe0"
+magenta = "#b3a5d9"
+brown = "#a38c7a"
+
+bright_red = "#ff9da5"
+bright_yellow = "#f0d99e"
+bright_green = "#b2e2cd"
+bright_cyan = "#a6edf4"
+bright_blue = "#aacdf0"
+bright_magenta = "#d1c5ef"
+
+# Shared by window borders and the generated shell surface borders.
+hyprland_active_border = "#70cfe0 #567eac 45deg"
+hyprland_inactive_border = "#293c48"
